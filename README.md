@@ -1,0 +1,1 @@
+# Multitask-CGCNN-for-Material-Property-Prediction
